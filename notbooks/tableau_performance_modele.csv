@@ -1,0 +1,7 @@
+Indicateur,Valeur,Interprétation
+Accuracy,0.77,77 % des prédictions sont correctes.
+Precision,0.56,56 % des clients prédits en churn quittent réellement l'entreprise.
+Recall,0.62,62 % des churners réels sont correctement détectés.
+F1-score,0.59,Compromis entre la précision et le rappel.
+PR-AUC,0.608,Bonne performance sur un jeu de données déséquilibré.
+Recall@10%,0.265,"26,5 % des churners sont détectés parmi les 10 % de clients les plus à risque."
